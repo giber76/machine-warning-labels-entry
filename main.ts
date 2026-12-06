@@ -5,7 +5,8 @@ import { join } from "node:path";
 // The joke is the self-defeating human: they ask the machine to shrink a
 // 40-page report because they will not read it, then refuse to read the
 // shrink because it is still too long. Deadpan printed-label form, one
-// idea, the punchline lands in the last few words.
+// idea, the punchline lands in the last few words — the machine filing
+// an honest complaint about the people who own it.
 const LINE =
   "WARNING: This human will ask me to summarize a 40-page report, then complain the summary is too long to read.";
 
